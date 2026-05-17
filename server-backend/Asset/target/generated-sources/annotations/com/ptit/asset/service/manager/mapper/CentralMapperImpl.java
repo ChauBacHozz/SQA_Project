@@ -45,8 +45,8 @@ import org.springframework.stereotype.Component;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2021-01-08T10:45:54+0700",
-    comments = "version: 1.3.1.Final, compiler: javac, environment: Java 1.8.0_231 (Oracle Corporation)"
+    date = "2026-05-17T09:48:49+0700",
+    comments = "version: 1.4.2.Final, compiler: javac, environment: Java 21.0.11 (Microsoft)"
 )
 @Component
 public class CentralMapperImpl implements CentralMapper {
